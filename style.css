@@ -1,0 +1,386 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+section {
+    padding: 20px;
+}
+
+h1{
+    font-size: 100px;
+    margin-bottom: 2px;
+}
+
+h2{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+p{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.hero{
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.5),
+                        rgba(0,0,0,0.5)),
+        url("Content/240_F_1157931981_DZHpt79epVjkDsjgJooHoDakBBoVLHht.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero h1{
+    margin-top: 2px;
+    color: #98d2EB;
+}
+
+.hero h2{
+    color: #ffffff;
+}
+
+.hero img{
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 8px rgba(0,0,0,0.1);
+    width: 150px;
+    height: 100px;
+}
+
+.hero button{
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #134074;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    shadow: 0 5px 8px rgba(247, 242, 242, 0.1);
+}
+.about-section{
+    padding: 80px 10%;
+    background-color: #ffffff;
+}
+
+.about-container{
+    display: flex;
+    margin-bottom: 1px;
+    gap: 50px;
+    justify-content: space-between;
+}
+
+.about-left, .about-right{
+    flex: 1;
+}
+
+.small-heading{
+    color: #135590;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.about-left h2{
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 1.3;
+    color: #2c632a;
+}
+
+.about-right p{
+    font-size: 20px;
+    color: #666;
+    line-height: 1.8;
+}
+.project-card{
+    background-color: #9de1e4;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 8px rgba(0,0,0,0.1);
+}
+
+.impact{
+    padding: 80px 50px;
+    text-align: center;
+    background:linear-gradient(135deg, #f9f9f9, #f9f9f9);
+    color: white;
+}
+.impact h2{
+    font-size: 60px;
+    margin-bottom: 5%;
+    color: #134074;
+}
+.impact-container{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    flex-direction: row;
+    al
+}
+.impact-card{
+   
+    width: 280px;
+    padding: 40px 20px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 20px;
+    transition: 0.3s;
+    background: linear-gradient(135deg, #134074, #1c7ed6);
+
+    
+}
+.impact-card:hover{
+    transform: translateY(-10px);
+}
+.impact-card h3{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.impact-card p{
+    font-size: 24px;
+    margin: 0;
+}
+.volunteer{
+    background-color: #aed17a;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 5px;
+    box-shadow: 0 5px 8px rgba(0,0,0,0.1);
+}
+.volunteer button{
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #134074;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    shadow: 0 5px 8px rgba(247, 242, 242, 0.1);
+}
+.volunteer h2{
+    color: #0b2545;
+    margin-bottom: 20px;
+}
+.volunteer p{
+    font-size: 20px;
+    color: #000000;
+    line-height: 1.8;
+    text-align: center;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #135590;
+    color: white;
+    border-radius: 5px;
+}
+.social-sidebar{
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1000;
+}
+
+.social-sidebar a{
+    display: block;
+    width: 50px;
+    height: 50px;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    font-size: 24px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-sidebar a:hover{
+    width: 60px;
+}
+
+.facebook{
+    background: #3b5998;
+}
+
+.twitter{
+    background: #1da1f2;
+}
+
+.instagram{
+    background: #e4405f;
+}
+
+.linkedin{
+    background: #0077b5;
+}
+
+.youtube{
+    background: #bd081c;
+}
+
+
+
+/* =========================
+   CAROUSEL
+========================= */
+
+.carousel{
+    position: relative;
+    width: 90%;
+    max-width: 1100px;
+    height: 450px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+}
+
+.cards{
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.card{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    width: 500px;
+    height: 400px;
+
+    margin-left: -250px;
+    margin-top: -200px;
+
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    transition: all 0.5s ease;
+}
+
+.card img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.card h3{
+    text-align: center;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.card p{
+    text-align: center;
+    padding: 0 10px;
+    font-size: 16px;
+    color: #555;
+}
+/* Left Card */
+
+.left{
+    transform:
+        translateX(-280px)
+        rotateY(40deg)
+        scale(0.8);
+
+    opacity: 0.5;
+    z-index: 1;
+}
+
+/* Center Card */
+
+.active{
+    transform:
+        translateX(0)
+        rotateY(0deg)
+        scale(1);
+
+    opacity: 1;
+    z-index: 10;
+}
+
+/* Right Card */
+
+.right{
+    transform:
+        translateX(280px)
+        rotateY(-40deg)
+        scale(0.8);
+
+    opacity: 0.5;
+    z-index: 1;
+}
+
+/* Buttons */
+
+#prev,
+#next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #135590;
+    color: white;
+
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 20;
+}
+
+#prev{
+    left: 50px;
+}
+
+#next{
+    right: 50px;
+}
+
+#prev:hover,
+#next:hover{
+    background: #0d3f6b;
+}
+
+.projects-section{
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.projects-title{
+    font-size: 48px;
+    color: #135590;
+    margin-bottom: 40px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
